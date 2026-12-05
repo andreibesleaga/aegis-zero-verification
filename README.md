@@ -1,16 +1,19 @@
 # aegis-zero-verification
 
+[![tests](https://github.com/andreibesleaga/aegis-zero-verification/actions/workflows/tests.yml/badge.svg)](https://github.com/andreibesleaga/aegis-zero-verification/actions/workflows/tests.yml)
+
 This repository recomputes every figure of the article "Historical Systems for Modern Resilience:
 Re-Engineering Pre-Electric Civilization with Twenty-First-Century Science" by Andrei N. Besleaga (2026).
 The article defines AEGIS-ZERO v3, a signalling protocol that needs no electricity.
 Each number is computed by code in `src/aegis_zero/` and asserted by at least one test.
+The article cites this repository at version 1.0.0 (tag `v1.0.0`).
 
 ## How to run
 
-Python 3.10 or later. The library uses only the standard library. The tests need `pytest` and `pytest-bdd`
+Python 3.11 or later (tested on 3.11, 3.12, 3.13 and 3.14). The library uses only the standard library. The tests need `pytest` and `pytest-bdd`
 (and `pytest-cov` for the coverage figure), pinned in `requirements-dev.txt`.
 
-```
+```bash
 uv venv
 uv pip install -r requirements-dev.txt
 PYTHONPATH=src .venv/bin/python -m aegis_zero     # prints every figure, about 20 seconds
@@ -21,6 +24,9 @@ PYTHONPATH=src .venv/bin/python -m aegis_zero     # prints every figure, about 2
 Without `uv`: `python -m venv .venv`, then `.venv/bin/pip install -r requirements-dev.txt`, and the same
 commands. The Monte Carlo runs use fixed seeds, so the output is the same on every run. The tests use no
 network and no clock.
+
+The same suite runs on GitHub on every push, on Python 3.11 and 3.14 (`.github/workflows/tests.yml`). The
+run fails when a test fails or when line coverage of `src/` is below 100 %.
 
 ## The protocol in brief
 
@@ -147,7 +153,7 @@ The 1,399 logical qubits for RSA-2048 are the figure quoted in the article. The 
 
 ## Layout
 
-```
+```text
 src/aegis_zero/    code, draft_v2, hearths, channel, arq, modes, physics, damm, crypto, report
 tests/unit/        one file per module
 tests/features/    Gherkin scenarios
@@ -156,7 +162,10 @@ tests/steps/       pytest-bdd step definitions
 
 ## Cite
 
-See `CITATION.cff`. Repository: https://github.com/andreibesleaga/aegis-zero-verification
+Besleaga, A. N. (2026). *aegis-zero-verification* (version 1.0.0).
+<https://github.com/andreibesleaga/aegis-zero-verification>
+
+The same data, with the author's ORCID and the article, is in `CITATION.cff`.
 
 ## Licence
 

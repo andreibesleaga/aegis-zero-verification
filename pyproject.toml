@@ -9,7 +9,7 @@ description = "Reproduces every computed figure of the AEGIS-ZERO v3 article, ea
 readme = "README.md"
 license = { text = "Apache-2.0" }
 authors = [{ name = "Andrei N. Besleaga" }]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = []
 
 [project.optional-dependencies]
