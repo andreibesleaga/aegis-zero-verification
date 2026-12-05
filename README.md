@@ -3,7 +3,8 @@
 [![tests](https://github.com/andreibesleaga/aegis-zero-verification/actions/workflows/tests.yml/badge.svg)](https://github.com/andreibesleaga/aegis-zero-verification/actions/workflows/tests.yml)
 
 This repository recomputes every figure of the article "Historical Systems for Modern Resilience:
-Re-Engineering Pre-Electric Civilization with Twenty-First-Century Science" by Andrei N. Besleaga (2026).
+Re-Engineering Pre-Electric Civilization with Twenty-First-Century Science" by Andrei N. Besleaga (2026),
+published on Zenodo: <https://doi.org/10.5281/zenodo.24858227>.
 The article defines AEGIS-ZERO v3, a signalling protocol that needs no electricity.
 Each number is computed by code in `src/aegis_zero/` and asserted by at least one test.
 The article cites this repository at version 1.0.0 (tag `v1.0.0`).
@@ -165,7 +166,10 @@ tests/steps/       pytest-bdd step definitions
 Besleaga, A. N. (2026). *aegis-zero-verification* (version 1.0.0).
 <https://github.com/andreibesleaga/aegis-zero-verification>
 
-The same data, with the author's ORCID and the article, is in `CITATION.cff`.
+The article: Besleaga, A. N. (2026). *Historical Systems for Modern Resilience: Re-Engineering Pre-Electric
+Civilization with Twenty-First-Century Science*. Zenodo. <https://doi.org/10.5281/zenodo.24858227>
+
+The same data, with the author's ORCID, is in `CITATION.cff`.
 
 ## Licence
 

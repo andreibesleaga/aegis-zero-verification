@@ -24,3 +24,7 @@ references:
         given-names: "Andrei N."
         orcid: "https://orcid.org/0009-0001-3464-5283"
     year: 2026
+    doi: "10.5281/zenodo.24858227"
+    url: "https://doi.org/10.5281/zenodo.24858227"
+    publisher:
+      name: "Zenodo"
