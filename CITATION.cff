@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "aegis-zero-verification"
+abstract: "Recomputes every figure of the AEGIS-ZERO v3 article, each one asserted by a test."
+type: software
+authors:
+  - family-names: "Besleaga"
+    given-names: "Andrei N."
+version: "1.0.0"
+date-released: "2026-12-05"
+license: Apache-2.0
+repository-code: "https://github.com/andreibesleaga/aegis-zero-verification"
+keywords:
+  - AEGIS-ZERO
+  - error-detecting code
+  - GF(5)
+  - Damm check digit
